@@ -78,3 +78,5 @@ cd ..
 cd freeCodeCamp/node_modules/
 cd ../..
 ls --color=auto
+__vsc_prompt_cmd_original
+clear
