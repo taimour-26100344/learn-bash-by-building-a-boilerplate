@@ -149,3 +149,4 @@ __vsc_prompt_cmd_original
 mkdir client/stc
 mkdir client/src
 mv index.html ./client/src/
+find
