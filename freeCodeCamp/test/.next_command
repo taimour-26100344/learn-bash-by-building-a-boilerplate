@@ -175,3 +175,4 @@ cd images
 ls --color=auto
 mv hea
 mv header.png ..
+ls --color=auto
