@@ -156,3 +156,4 @@ rm -r client/stc/
 mv styles.css ./client/src/
 find
 find client/
+find --help
