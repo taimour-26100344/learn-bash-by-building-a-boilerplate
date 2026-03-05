@@ -87,3 +87,5 @@ cd website/
 ls --color=auto
 echo hello websire
 echo hello website
+__vsc_prompt_cmd_original
+touch index.html
