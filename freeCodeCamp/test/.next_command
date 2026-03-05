@@ -77,3 +77,4 @@ cd .
 cd ..
 cd freeCodeCamp/node_modules/
 cd ../..
+ls --color=auto
