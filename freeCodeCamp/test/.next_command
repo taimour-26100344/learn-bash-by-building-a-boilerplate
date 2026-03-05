@@ -240,3 +240,8 @@ find website-boilerplate/
 clear
 echo goodbye terminal
 exit
+[ -d "$HOME/bin" ]
+[ -d "$HOME/.local/bin" ]
+echo -n 6239a482-a110-4396-862e-bc3418dd4537
+cat /proc/self/environ
+echo -n 6239a482-a110-4396-862e-bc3418dd4537
