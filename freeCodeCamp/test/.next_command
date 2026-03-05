@@ -206,3 +206,5 @@ touch ./client/assets/fonts/lato-light.ttf
 ls --color=auto
 find
 rm --help
+__vsc_prompt_cmd_original
+rm -r fonts/
