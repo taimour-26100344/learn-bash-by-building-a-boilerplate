@@ -65,3 +65,7 @@ clear
 ls --color=auto
 cd src
 pwd
+cd ./
+cd /
+cd /workspace/project/freeCodeCamp/node_modules/has/src
+ls --color=auto
