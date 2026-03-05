@@ -173,3 +173,5 @@ cd client/assets/images/
 cd ../../..
 cd images
 ls --color=auto
+mv hea
+mv header.png ..
