@@ -83,3 +83,4 @@ clear
 __vsc_prompt_cmd_original
 mkdir website
 ls --color=auto
+cd website/
