@@ -115,3 +115,4 @@ cp background.jpg ./images/background.jpg
 cd images/
 ks
 ls --color=auto
+cd ..
